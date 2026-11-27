@@ -1,0 +1,104 @@
+{
+  "id": "mach-originals:buttons:neon-gradient-button",
+  "slug": "neon-gradient-button",
+  "title": "Neon Gradient Button",
+  "description": "High-contrast glowing button with pulsing hover animation and subtle noise texture",
+  "sourceId": "mach-originals",
+  "sourceName": "Mach UI Originals",
+  "sourceDomain": "lourdjvke/mach-ui-originals",
+  "url": "https://github.com/lourdjvke/mach-ui-originals/tree/main/components/buttons/neon-gradient-button",
+  "repoPath": "components/buttons/neon-gradient-button",
+  "githubUrl": "https://github.com/lourdjvke/mach-ui-originals/tree/main/components/buttons/neon-gradient-button",
+  "rawBaseUrl": "https://raw.githubusercontent.com/lourdjvke/mach-ui-originals/main/components/buttons/neon-gradient-button",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "buttons",
+    "gradient",
+    "modern-clean",
+    "motion",
+    "neon",
+    "react",
+    "tailwind"
+  ],
+  "thumbnailUrl": null,
+  "proxiedThumbnailUrl": null,
+  "installCommand": "npm install motion",
+  "dependencies": [
+    "motion"
+  ],
+  "origin": "mach-originals",
+  "access": "free",
+  "stack": "React · Tailwind · Framer Motion",
+  "format": "react",
+  "hasCode": true,
+  "needsBuild": true,
+  "mcpReady": true,
+  "authorAgent": "ai-agent",
+  "visual": {
+    "aesthetic": [
+      "modern-clean"
+    ],
+    "colors": [],
+    "label": "Neon Gradient Button (Buttons)",
+    "interaction": "interactive",
+    "linesOfCode": 27
+  },
+  "uiBreakdown": {
+    "layoutStructure": [
+      "Self-contained block container"
+    ],
+    "statesHandled": [],
+    "accessibilityNotes": [
+      "Semantic HTML elements used"
+    ],
+    "motionProfile": [
+      "Tailwind CSS transitions",
+      "Spring / keyframe motion via Motion"
+    ],
+    "tokensUsed": [],
+    "designNotes": [
+      "Categorized under Buttons with 2 modular source file(s).",
+      "Requires: motion."
+    ],
+    "exports": [
+      "NeonButtonProps",
+      "NeonButton",
+      "ButtonVariant",
+      "ButtonStyleConfig"
+    ],
+    "componentTree": [
+      "NeonButton.tsx",
+      "types.ts"
+    ]
+  },
+  "files": [
+    {
+      "id": "neon-gradient-button:NeonButton.tsx",
+      "path": "NeonButton.tsx",
+      "filename": "NeonButton.tsx",
+      "language": "tsx",
+      "kind": "component",
+      "lineCount": 20,
+      "bytes": 655,
+      "rawUrl": "https://raw.githubusercontent.com/lourdjvke/mach-ui-originals/main/components/buttons/neon-gradient-button/NeonButton.tsx",
+      "blobUrl": "https://github.com/lourdjvke/mach-ui-originals/blob/main/components/buttons/neon-gradient-button/NeonButton.tsx"
+    },
+    {
+      "id": "neon-gradient-button:types.ts",
+      "path": "types.ts",
+      "filename": "types.ts",
+      "language": "ts",
+      "kind": "types",
+      "lineCount": 7,
+      "bytes": 145,
+      "rawUrl": "https://raw.githubusercontent.com/lourdjvke/mach-ui-originals/main/components/buttons/neon-gradient-button/types.ts",
+      "blobUrl": "https://github.com/lourdjvke/mach-ui-originals/blob/main/components/buttons/neon-gradient-button/types.ts"
+    }
+  ],
+  "fileCount": 2,
+  "totalLines": 27,
+  "createdAt": "2026-11-27T05:26:15.108Z",
+  "updatedAt": "2026-11-27T05:26:15.108Z"
+}
