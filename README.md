@@ -1,2 +1,6 @@
-# mach-ui-originals
-Mach UI Originals — Multi-file AI-generated UI components curated and indexed for the Mach UI MCP catalog.
+# Mach UI Originals
+
+Curated multi-file original UI components collected via the Mach UI Originals AAW Worker and indexed in `/registry.json` for automatic import into Mach UI MCP.
+
+- **Master Register:** [`registry.json`](./registry.json)
+- **Structure:** `components/<category>/<component-slug>/<source-files>`
